@@ -17,6 +17,7 @@ import Ejemplo09 from "./pages/Ejemplo09";
 import Ejemplo10 from "./pages/Ejemplo10";
 import Ejemplo11 from "./pages/Ejemplo11";
 import Ejemplo12 from "./pages/Ejemplo12";
+import Ejemplo09ejercicio from "./pages/Ejemplo09ejercicio"
 
 function App() {
   return (
@@ -104,6 +105,7 @@ function App() {
           <Route path="/ejemplo07" element={<Ejemplo07 />} />
           <Route path="/ejemplo08" element={<Ejemplo08 />} />
           <Route path="/ejemplo09" element={<Ejemplo09 />} />
+          <Route path="/ejemplo09Ejercicio" element={<Ejemplo09ejercicio />} />
           <Route path="/ejemplo10" element={<Ejemplo10 />} />
           <Route path="/ejemplo11" element={<Ejemplo11 />} />
           <Route path="/ejemplo12" element={<Ejemplo12 />} />

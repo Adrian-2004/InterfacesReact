@@ -5,6 +5,18 @@ import PSOE from "./pages/PSOE";
 import PP from "./pages/PP";
 import VOX from "./pages/VOX";
 import FrenteAmplio from "./pages/FrenteAmplio";
+import Ejemplo01 from "./pages/Ejemplo01";
+import Ejemplo02 from "./pages/Ejemplo02";
+import Ejemplo03 from "./pages/Ejemplo03";
+import Ejemplo04 from "./pages/Ejemplo04";
+import Ejemplo05 from "./pages/Ejemplo05";
+import Ejemplo06 from "./pages/Ejemplo06";
+import Ejemplo07 from "./pages/Ejemplo07";
+import Ejemplo08 from "./pages/Ejemplo08";
+import Ejemplo09 from "./pages/Ejemplo09";
+import Ejemplo10 from "./pages/Ejemplo10";
+import Ejemplo11 from "./pages/Ejemplo11";
+import Ejemplo12 from "./pages/Ejemplo12";
 
 function App() {
   return (
@@ -19,8 +31,48 @@ function App() {
         <Link to="/VOX" className="hover:underline font-semibold text-green-400">
           VOX
         </Link>
-        <Link to="/FrenteAmplio" className="hover:underline font-semibold text-orange-400">
+        <Link
+          to="/FrenteAmplio"
+          className="hover:underline font-semibold text-orange-400"
+        >
           FrenteAmplio
+        </Link>
+
+        <Link to="/ejemplo01" className="hover:underline font-semibold">
+          Ejemplo 01
+        </Link>
+        <Link to="/ejemplo02" className="hover:underline font-semibold">
+          Ejemplo 02
+        </Link>
+        <Link to="/ejemplo03" className="hover:underline font-semibold">
+          Ejemplo 03
+        </Link>
+        <Link to="/ejemplo04" className="hover:underline font-semibold">
+          Ejemplo 04
+        </Link>
+        <Link to="/ejemplo05" className="hover:underline font-semibold">
+          Ejemplo 05
+        </Link>
+        <Link to="/ejemplo06" className="hover:underline font-semibold">
+          Ejemplo 06
+        </Link>
+        <Link to="/ejemplo07" className="hover:underline font-semibold">
+          Ejemplo 07
+        </Link>
+        <Link to="/ejemplo08" className="hover:underline font-semibold">
+          Ejemplo 08
+        </Link>
+        <Link to="/ejemplo09" className="hover:underline font-semibold">
+          Ejemplo 09
+        </Link>
+        <Link to="/ejemplo10" className="hover:underline font-semibold">
+          Ejemplo 10
+        </Link>
+        <Link to="/ejemplo11" className="hover:underline font-semibold">
+          Ejemplo 11
+        </Link>
+        <Link to="/ejemplo12" className="hover:underline font-semibold">
+          Ejemplo 12
         </Link>
       </nav>
 
@@ -29,7 +81,7 @@ function App() {
         <h2 className="text-xl font-semibold text-black mt-1">
           Elecciones 29N 2026
         </h2>
-        <h3 className="p-3 text-base text-white mt-2">
+        <h3 className="p-3 text-base text-slate-700 mt-2">
           Pulsa arriba de todo en el partido que quieras visitar. Para saber su
           campaña personal.
         </h3>
@@ -43,6 +95,18 @@ function App() {
           <Route path="/PP" element={<PP />} />
           <Route path="/VOX" element={<VOX />} />
           <Route path="/FrenteAmplio" element={<FrenteAmplio />} />
+          <Route path="/ejemplo01" element={<Ejemplo01 />} />
+          <Route path="/ejemplo02" element={<Ejemplo02 />} />
+          <Route path="/ejemplo03" element={<Ejemplo03 />} />
+          <Route path="/ejemplo04" element={<Ejemplo04 />} />
+          <Route path="/ejemplo05" element={<Ejemplo05 />} />
+          <Route path="/ejemplo06" element={<Ejemplo06 />} />
+          <Route path="/ejemplo07" element={<Ejemplo07 />} />
+          <Route path="/ejemplo08" element={<Ejemplo08 />} />
+          <Route path="/ejemplo09" element={<Ejemplo09 />} />
+          <Route path="/ejemplo10" element={<Ejemplo10 />} />
+          <Route path="/ejemplo11" element={<Ejemplo11 />} />
+          <Route path="/ejemplo12" element={<Ejemplo12 />} />
         </Routes>
       </main>
     </>

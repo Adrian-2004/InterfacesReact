@@ -11,6 +11,16 @@ function MiComponente(){
 console.log("Has cambiado el contador:", contador )
     }, [contador])
 
+useEffect(()=> 
+{console.log("Esto ocurre cuando se renderice el componente")}, [])
+useEffect(()=> 
+{console.log("Esto ocurre cuando se monta el componente")
+
+    return ()=>{
+        console.log("Esto ocurre una vez cunado se desmonta el componente")
+    }
+}, [])
+
 
     function handleClick(){
         setContador(prev => prev+1)

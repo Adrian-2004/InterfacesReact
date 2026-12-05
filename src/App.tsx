@@ -17,13 +17,14 @@ import Ejemplo09 from "./pages/Ejemplo09";
 import Ejemplo10 from "./pages/Ejemplo10";
 import Ejemplo11 from "./pages/Ejemplo11";
 import Ejemplo12 from "./pages/Ejemplo12";
-import Ejemplo13 from "./pages/Ejemplo13";
+//import Ejemplo13 from "./pages/Ejemplo13";
 import Ejemplo14 from "./pages/Ejemplo14";
 import Ejemplo15 from "./pages/Ejemplo15";
 import Ejemplo16 from "./pages/Ejemplo16";
 import Ejemplo17 from "./pages/Ejemplo17";
 import Ejemplo18 from "./pages/Ejemplo18";
 import Ejemplo09ejercicio from "./pages/Ejemplo09ejercicio"
+import Detector from "./pages/Detector"
 
 function App() {
   return (
@@ -81,6 +82,9 @@ function App() {
         <Link to="/ejemplo12" className="hover:underline font-semibold">
           Ejemplo 12
         </Link>
+        <Link to="/Detector" className="hover:underline font-semibold">
+          Detector
+        </Link>
       </nav>
 
       <div className="p-6">
@@ -115,12 +119,13 @@ function App() {
           <Route path="/ejemplo10" element={<Ejemplo10 />} />
           <Route path="/ejemplo11" element={<Ejemplo11 />} />
           <Route path="/ejemplo12" element={<Ejemplo12 />} />
-          <Route path="/ejemplo13" element={<Ejemplo13 />} />
+          {/* <Route path="/ejemplo13" element={<Ejemplo13 />} /> */}
           <Route path="/ejemplo14" element={<Ejemplo14 />} />
           <Route path="/ejemplo15" element={<Ejemplo15 />} />
           <Route path="/ejemplo16" element={<Ejemplo16 />} />
           <Route path="/ejemplo17" element={<Ejemplo17 />} />
           <Route path="/ejemplo18" element={<Ejemplo18 />} />
+          <Route path="/detector" element={<Detector/>} />
         </Routes>
       </main>
     </>
